@@ -45,6 +45,8 @@ Linear algebra tool implementing Gaussian and Gauss-Jordan elimination (REF/RREF
 - **B.Eng, IoT System and Information Engineering** — KMITL, GPA 3.66
 - **Exchange student, University of Electro-Communications (UEC), Japan** — AI & Robotics lab sessions, CV research project, industry visits
 - **CEFR C1** — English proficiency (Edusoft Ltd., valid through 2027)
+- **TOEIC 865**
+- **JLPT N5** — Japanese Language Proficiency Test
 
 ---
 
